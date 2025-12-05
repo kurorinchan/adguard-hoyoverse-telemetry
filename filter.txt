@@ -1,0 +1,11 @@
+! Title: Hoyoverse Log Upload Blocklist
+! Description: Blocks analytics/log-upload domains used by Hoyoverse titles.
+! Homepage: https://github.com/kurorinchan/adguard-hoyoverse-telemetry
+! Note: Use this filter together with the AdGuard DNS filter for best coverage.
+! License: MIT
+! Version: 2025-12-05
+! Expires: 1 day
+
+! ---- Rules ----
+
+||zzz-log-upload-os.hoyoverse.com
